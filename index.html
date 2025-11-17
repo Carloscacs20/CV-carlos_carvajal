@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Carlos Carvajal - Ayudante de Cátedra</title>
+
+    <style>
+        /* ---------------- GENERAL ---------------- */
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Consolas", "Fira Code", monospace;
+            background: #0d1117;
+            color: #e6edf3;
+            overflow-x: hidden;
+        }
+
+        /* Animación Fade In */
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(15px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Animación typing */
+        @keyframes typing {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        @keyframes blink {
+            50% { border-color: transparent; }
+        }
+
+        .typing {
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 3px solid #00ff95;
+            width: 0;
+            animation: typing 3s steps(40) forwards, blink 0.7s infinite;
+        }
+
+        /* Contenedor general */
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: 40px auto;
+            background: #161b22;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 0 25px rgba(0, 255, 170, 0.15);
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        h1, h2, h3 {
+            color: #00ff95;
+            letter-spacing: 1px;
+        }
+
+        h2:hover {
+            color: #5affc4;
+            text-shadow: 0 0 8px #00ff95;
+            transition: 0.3s;
+        }
+
+        .section-line {
+            height: 2px;
+            width: 100%;
+            background: linear-gradient(90deg, #00ff95, transparent);
+            margin: 10px 0 25px;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+
+        /* ---------------- HEADER ---------------- */
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #00ff95;
+            box-shadow: 0 0 15px rgba(0, 255, 170, 0.5);
+            animation: fadeIn 1.8s ease-out;
+        }
+
+
+        /* ---------------- LISTAS / TAGS ---------------- */
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .tag {
+            background: #00ff95;
+            color: #0d1117;
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            margin-right: 5px;
+            display: inline-block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            transform: scale(1);
+            transition: 0.3s;
+        }
+
+        .tag:hover {
+            transform: scale(1.12);
+            box-shadow: 0 0 10px #00ff95;
+        }
+
+        .two-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        @media(max-width: 900px) {
+            .two-columns {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <img src="FotoCV.jpg" alt="Foto de perfil">
+
+        <h1 class="typing">Carlos Carvajal – Ingeniero de Software</h1>
+    </div>
+
+    <!-- Contacto -->
+    <div class="section">
+        <h2>Contacto</h2>
+        <div class="section-line"></div>
+
+        <p><strong>Teléfono:</strong> 0983831795</p>
+        <p><strong>Email:</strong> carlosabelcarvajalsosa@hotmail.com</p>
+        <p><strong>Ciudad:</strong> Quito, Ecuador</p>
+    </div>
+
+    <!-- Perfil Profesional -->
+    <div class="section">
+        <h2>Perfil Profesional</h2>
+        <div class="section-line"></div>
+        <p>
+            Estudiante de Ingeniería de Software con formación en programación, lógica, 
+            estructuras de datos y fundamentos de TI. Capaz de explicar conceptos técnicos de manera 
+            clara y con experiencia apoyando a compañeros en asignaturas clave. 
+            Responsable, puntual y con vocación docente.
+        </p>
+    </div>
+
+    <!-- Educación -->
+    <div class="section">
+        <h2>Educación</h2>
+        <div class="section-line"></div>
+
+        <p><strong>Ingeniería de Software</strong><br>
+           Universidad de Las Américas (UDLA)<br>
+           <em>2025 – Actualidad</em></p>
+    </div>
+
+    <!-- Cursos -->
+    <div class="section">
+        <h2>Cursos Relevantes</h2>
+        <div class="section-line"></div>
+
+        <ul>
+            <li>Fundamentos de TI – Cisco</li>
+            <li>Fundamentos de Python I y II – Cisco</li>
+            <li>Mantenimiento de Computadoras – IEEE</li>
+            <li>Ingeniería de Requisitos – Udemy</li>
+            <li>Linux Unhatched – Cisco</li>
+        </ul>
+    </div>
+
+    <!-- Habilidades -->
+    <div class="section">
+        <h2>Habilidades</h2>
+        <div class="section-line"></div>
+
+        <div class="two-columns">
+
+            <div>
+                <h3>Técnicas</h3>
+                <span class="tag">Python</span>
+                <span class="tag">Java</span>
+                <span class="tag">C</span>
+                <span class="tag">Git</span>
+                <span class="tag">GitHub</span>
+                <span class="tag">Linux</span>
+                <span class="tag">UML</span>
+                <span class="tag">Requisitos</span>
+            </div>
+
+            <div>
+                <h3>Blandas</h3>
+                <span class="tag">Comunicación</span>
+                <span class="tag">Trabajo en equipo</span>
+                <span class="tag">Paciencia</span>
+                <span class="tag">Responsabilidad</span>
+                <span class="tag">Liderazgo</span>
+                <span class="tag">Organización</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Proyectos -->
+    <div class="section">
+        <h2>Proyectos</h2>
+        <div class="section-line"></div>
+
+        <ul>
+            <li><strong>App para manejo de estrés estudiantil</strong> – Prototipo (Figma)</li>
+            <li><strong>Tutoría informal a compañeros</strong> – Apoyo en programación y matemáticas</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
